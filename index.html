@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SR Aadhrinath | Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Arial', sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: #0b0b16;
+        color: white;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 8%;
+        background: #151525;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    header h2 {
+        color: #a78bfa;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #a78bfa;
+    }
+
+    .hero {
+        min-height: 90vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 30px;
+        background: linear-gradient(135deg, #0b0b16, #21143d);
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+        color: #a78bfa;
+    }
+
+    .hero p {
+        font-size: 18px;
+        color: #c4c4d4;
+        margin: 8px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 13px 30px;
+        background: #a78bfa;
+        color: #0b0b16;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: white;
+        transform: scale(1.05);
+    }
+
+    section {
+        padding: 80px 10%;
+    }
+
+    .title {
+        font-size: 32px;
+        color: #a78bfa;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .about {
+        text-align: center;
+        max-width: 850px;
+        margin: auto;
+        color: #c4c4d4;
+        line-height: 1.8;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .card {
+        background: #19192b;
+        padding: 30px;
+        border-radius: 15px;
+        flex: 1 1 220px;
+        text-align: center;
+        border: 1px solid #30264c;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        border-color: #a78bfa;
+    }
+
+    .card h3 {
+        color: #a78bfa;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        color: #c4c4d4;
+        line-height: 1.6;
+    }
+
+    .contact {
+        text-align: center;
+    }
+
+    .contact p {
+        margin: 15px;
+        color: #c4c4d4;
+    }
+
+    .contact a {
+        color: #a78bfa;
+        text-decoration: none;
+    }
+
+    footer {
+        background: #151525;
+        text-align: center;
+        padding: 22px;
+        color: #aaa;
+    }
+
+    @media(max-width: 650px) {
+        header {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        nav a {
+            margin: 0 6px;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+        }
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <h2>AADHRINATH.</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="hero" id="home">
+
+    <h1>Hey, I'm <span>SR Aadhrinath</span></h1>
+
+    <p>💪 Fitness Influencer | 🎬 Content Creator</p>
+
+    <p>💻 Programmer | Tech Enthusiast</p>
+
+    <p>Dream Big. Stay Fit. Keep Coding.</p>
+
+    <a href="#about" class="btn">Explore My World</a>
+
+</section>
+
+<!-- About -->
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+
+        <p>
+            Hey! I'm SR Aadhrinath, a fitness enthusiast,
+            content creator, and programmer.
+
+            I'm passionate about fitness, creating engaging
+            content, and exploring the world of technology.
+
+            I love coding and have knowledge of multiple
+            programming languages. I believe in continuous
+            learning, self-improvement, and pushing my limits.
+
+            My motto is simple: Stay Consistent, Stay Creative,
+            and Never Stop Growing!
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Skills -->
+<section id="skills">
+
+    <h2 class="title">What I Do</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>💪 Fitness Influencer</h3>
+            <p>
+                Passionate about fitness, workouts,
+                discipline, and a healthy lifestyle.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎬 Content Creator</h3>
+            <p>
+                Creating engaging content and sharing
+                creativity through social media.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Programmer</h3>
+            <p>
+                Interested in programming, technology,
+                and learning multiple coding languages.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Programming -->
+<section>
+
+    <h2 class="title">Programming Interests</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python, C, C++, Java</p>
+        </div>
+
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Always exploring new technologies and coding skills.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+    <h2 class="title">Let's Connect</h2>
+
+    <p>📸 Instagram:
+        <a href="https://www.instagram.com/aadhrrii_/"
+           target="_blank">@aadhrrii_</a>
+    </p>
+
+    <p>💻 GitHub: Add your GitHub profile link here</p>
+
+    <p>📧 Email: Add your email here</p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 SR Aadhrinath | Built with ❤️ and Code</p>
+</footer>
+
+
+</body> </html>
